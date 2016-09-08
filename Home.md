@@ -20,8 +20,8 @@ It seems like it would be easiest for this language to be either a Lisp or a For
 
 ## Choose Your Own Adventure
 
-[[Lisp ideas]]
-[[Forth ideas]]
+* [[Lisp ideas]]
+* [[Forth ideas]]
 
 ## Host requirements
 
