@@ -18,21 +18,9 @@ I'd like to explore this idea and see what happens.
 
 It seems like it would be easiest for this language to be either a Lisp or a Forth. I don't know much about Forth yet, but I've heard that it may be well-suited for a DSL like this, and that it's even easier to implement a Forth interpreter than it is to implement a Lisp interpreter. I do think readability is important too, so that's something to consider.
 
+EDIT: Leaning towards Forth now. It's so simple to implement a Forth interpreter!
+
 ## Choose Your Own Adventure
 
 * [[Lisp ideas]]
 * [[Forth ideas]]
-
-## Host requirements
-
-* Numbers/math
-  * floating point arithmetic
-  * min/max
-  * number equality/ordering
-
-* String operations / simple regex parsing
-  * not strictly required, could also just provide a lookup of strings like `Cmaj7` to the right data structures
-
-* A list/array structure and operations to work with it
-
-* Booleans/conditions
